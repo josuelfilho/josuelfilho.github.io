@@ -140,7 +140,12 @@
   /* ---------- Idioma ---------- */
   function applyLang() {
     document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
-    $$("[data-i18n]").forEach(el => { el.innerHTML = t(el.dataset.i18n); });
+    $$("[data-i18n]").forEach(el => {
+      // Guarda o texto original do HTML: se faltar uma tradução, ele é mantido em vez de mostrar a chave.
+      if (el.dataset.orig === undefined) el.dataset.orig = el.innerHTML;
+      const k = el.dataset.i18n;
+      el.innerHTML = (I18N[lang] && I18N[lang][k]) || I18N.pt[k] || el.dataset.orig;
+    });
     $$(".lang-switch button").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
     document.title = lang === "pt" ? "Josuel Filho · Desenvolvedor ERP Sankhya" : "Josuel Filho · Sankhya ERP Developer";
     renderCaps(); renderStack(); renderExperience(); renderFilters(); renderProjects(); renderCode();
