@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Josuel Filho · Desenvolvedor ERP Sankhya</title>
+  <meta name="description" content="Josuel Filho — Desenvolvedor Java, Angular, PL/SQL e especialista ERP Sankhya.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand"><span class="brand-mark">JF</span><span class="brand-name">Josuel Filho</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services" data-i18n="nav.services">Serviços</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#experience" data-i18n="nav.exp">Trajetória</a>
+        <a href="#projects" data-i18n="nav.projects">Projetos</a>
+        <a href="#code" data-i18n="nav.code">Código</a>
+        <a href="#process" data-i18n="nav.process">Como trabalho</a>
+        <a href="#contact" data-i18n="nav.contact">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button data-lang="pt" class="active">PT</button>
+          <button data-lang="en">EN</button>
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><span class="dot"></span><span data-i18n="hero.badge">Disponível para projetos</span></span>
+          <h1>Josuel Filho</h1>
+          <p class="hero-role" data-i18n="hero.role">Desenvolvedor Java · Angular · PL/SQL<br><strong>Especialista em ERP Sankhya</strong></p>
+          <p class="hero-lead" data-i18n="hero.lead">Transformo processos de negócio em customizações confiáveis: botões de ação, eventos, jobs, relatórios, dashboards e integrações que rodam todos os dias em indústrias, holdings, distribuidoras e no agronegócio.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.cta1">Ver projetos</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Falar comigo</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong data-count="8">0</strong><span>+</span><small data-i18n="hero.s1">anos em TI e ERP</small></div>
+            <div><strong data-count="6">0</strong><span>+</span><small data-i18n="hero.s2">anos com ERP Sankhya</small></div>
+            <div><strong data-count="120">0</strong><span>+</span><small data-i18n="hero.s3">customizações entregues</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="window">
+            <div class="window-bar"><i></i><i></i><i></i><span>Painel de Estoque · Demo</span></div>
+            <div class="window-body">
+              <div class="kpis">
+                <div class="kpi"><small data-i18n="mock.stockValue">Valor em estoque</small><b>R$ 8,4 mi</b><em class="up">▲ 6,2%</em></div>
+                <div class="kpi"><small data-i18n="mock.accuracy">Acuracidade</small><b>94,7%</b><em class="up">▲ 3,1 p.p.</em></div>
+                <div class="kpi"><small data-i18n="mock.counts">Inventários</small><b>64</b><em class="down">▼ 4</em></div>
+              </div>
+              <div class="chart">
+                <div class="chart-title" data-i18n="mock.adjust">Ajustes mensais (sobras x faltas)</div>
+                <div class="bars" id="heroBars"></div>
+              </div>
+            </div>
+          </div>
+          <div class="float-card fc-1"><span class="tag tag-green">Job</span> <span data-i18n="mock.job">Inventário diário enviado · 06:00</span></div>
+          <div class="float-card fc-2"><span class="tag tag-blue">Listener</span> <span data-i18n="mock.listener">Validação de nota aprovada</span></div>
+        </div>
+      </div>
+      <div class="container trust">
+        <span data-i18n="hero.trust">Segmentos atendidos</span>
+        <ul>
+          <li data-i18n="seg.1">Indústria química</li>
+          <li data-i18n="seg.2">Tintas e revestimentos</li>
+          <li data-i18n="seg.3">Holdings financeiras</li>
+          <li data-i18n="seg.4">Agronegócio</li>
+          <li data-i18n="seg.5">Distribuição e varejo</li>
+          <li data-i18n="seg.6">Educação</li>
+          <li data-i18n="seg.7">Hospitais</li>
+          <li data-i18n="seg.8">E-commerce</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <span class="section-kicker" data-i18n="about.kicker">Sobre</span>
+          <h2 data-i18n="about.title">Tecnologia a serviço da operação</h2>
+        </div>
+        <div class="about-text reveal">
+          <p data-i18n="about.p1">Sou desenvolvedor com carreira consolidada em TI e especialidade em ERP, com mais de 8 anos no mercado. Participei de implantações, manutenção, suporte, documentação e desenvolvimento para empresas de segmentos diversos: indústrias, varejo, atacado, serviços e agronegócio.</p>
+          <p data-i18n="about.p2">Meu foco é entender a regra de negócio antes de escrever código: mapear o processo com o usuário, validar os dados no banco e entregar uma solução que o time consegue usar e manter, com documentação e ajuda dentro da própria tela.</p>
+          <div class="about-pills">
+            <span data-i18n="about.pill1">Implantação</span>
+            <span data-i18n="about.pill2">Desenvolvimento</span>
+            <span data-i18n="about.pill3">Suporte e sustentação</span>
+            <span data-i18n="about.pill4">Documentação</span>
+            <span data-i18n="about.pill5">Fiscal / Contábil / RH</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / CAPABILITIES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="services.kicker">O que eu faço no Sankhya</span>
+          <h2 data-i18n="services.title">Customizações de ponta a ponta</h2>
+          <p data-i18n="services.sub">Clique em um tipo para ver os projetos que o utilizam.</p>
+        </div>
+        <div class="cap-grid" id="capGrid"></div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="stack.kicker">Stack técnica</span>
+          <h2 data-i18n="stack.title">Do banco de dados à interface</h2>
+        </div>
+        <div class="stack-grid" id="stackGrid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / EDUCATION -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="exp.kicker">Trajetória</span>
+          <h2 data-i18n="exp.title">Experiência e formação</h2>
+          <p data-i18n="exp.sub">Mais de 8 anos em TI, 6+ anos com o ERP Sankhya, de suporte e liderança de TI a desenvolvimento e liderança técnica de squad.</p>
+        </div>
+        <div class="exp-grid">
+          <ol class="timeline" id="timeline"></ol>
+          <aside class="exp-side">
+            <div class="side-card reveal">
+              <h3 data-i18n="exp.edu">Formação acadêmica</h3>
+              <div id="education"></div>
+            </div>
+            <div class="side-card reveal">
+              <h3 data-i18n="exp.certs">Certificações</h3>
+              <div id="certs"></div>
+            </div>
+            <div class="side-card reveal">
+              <h3 data-i18n="exp.langs">Idiomas</h3>
+              <div id="langs"></div>
+            </div>
+            <div class="side-card reveal">
+              <h3 data-i18n="exp.highlights">Projetos de destaque</h3>
+              <ul class="side-list" id="highlights"></ul>
+            </div>
+            <a class="btn btn-primary btn-block" href="cv/Josuel-Filho-CV.pdf" target="_blank" rel="noopener" data-i18n="contact.cv">Baixar CV</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="projects.kicker">Cases</span>
+          <h2 data-i18n="projects.title">Projetos em produção</h2>
+          <p data-i18n="projects.sub">Clientes anonimizados e telas recriadas com dados fictícios. As regras e soluções refletem entregas reais.</p>
+        </div>
+        <div class="filters" id="filters"></div>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- CODE -->
+    <section class="section" id="code">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="code.kicker">Exemplos de código</span>
+          <h2 data-i18n="code.title">Como as soluções são construídas</h2>
+          <p data-i18n="code.sub">Trechos simplificados e genéricos, ilustrando os padrões usados nos projetos.</p>
+        </div>
+        <div class="code-box reveal">
+          <div class="code-tabs" id="codeTabs"></div>
+          <div class="code-desc" id="codeDesc"></div>
+          <pre class="code-pre"><code id="codeBody"></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="process.kicker">Como trabalho</span>
+          <h2 data-i18n="process.title">Do chamado à entrega</h2>
+        </div>
+        <ol class="process">
+          <li class="reveal"><span>01</span><h3 data-i18n="process.1t">Diagnóstico</h3><p data-i18n="process.1d">Entendo o processo com o usuário e confiro os dados direto no banco (consultas de diagnóstico).</p></li>
+          <li class="reveal"><span>02</span><h3 data-i18n="process.2t">Desenho da solução</h3><p data-i18n="process.2d">Escolho o recurso certo: botão de ação, evento, job, procedure, relatório ou dashboard.</p></li>
+          <li class="reveal"><span>03</span><h3 data-i18n="process.3t">Desenvolvimento e teste</h3><p data-i18n="process.3d">Codifico em ambiente de teste, valido com dados reais e trato os casos de exceção.</p></li>
+          <li class="reveal"><span>04</span><h3 data-i18n="process.4t">Implantação e documentação</h3><p data-i18n="process.4d">Publico em produção, documento a regra e deixo ajuda dentro da própria tela.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <span class="section-kicker" data-i18n="contact.kicker">Contato</span>
+            <h2 data-i18n="contact.title">Vamos conversar sobre o seu ERP?</h2>
+            <p data-i18n="contact.sub">Customizações, dashboards, relatórios, integrações ou sustentação do Sankhya.</p>
+          </div>
+          <div class="contact-links">
+            <a class="btn btn-primary" href="mailto:josuelcka@gmail.com">josuelcka@gmail.com</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/josuel-filho" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/josuelfilho" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="cv/Josuel-Filho-CV.pdf" target="_blank" rel="noopener" data-i18n="contact.cv">Baixar CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Josuel Filho · Fortaleza, CE · Brasil</span>
+      <span data-i18n="footer.note">Telas e dados exibidos são fictícios, criados para demonstração.</span>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Fechar">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/mockups.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
